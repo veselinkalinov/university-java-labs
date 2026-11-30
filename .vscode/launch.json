@@ -3,6 +3,20 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Client",
+            "request": "launch",
+            "mainClass": "Lab.Lab_9.Client",
+            "projectName": "PNPE"
+        },
+        {
+            "type": "java",
+            "name": "Server",
+            "request": "launch",
+            "mainClass": "Lab.Lab_9.Server",
+            "projectName": "PNPE"
+        },
+        {
+            "type": "java",
             "name": "Main",
             "request": "launch",
             "mainClass": "Study.Session_7.UniqueStudents.Main",
