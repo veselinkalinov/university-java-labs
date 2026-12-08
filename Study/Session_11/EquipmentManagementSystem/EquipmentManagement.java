@@ -36,7 +36,6 @@ public class EquipmentManagement {
         }
     }
 
-    @SuppressWarnings("unchecked")
     public void load() throws IOException, ClassNotFoundException {
         Map<String, Equipment> restoredEquipment;
 
