@@ -5,6 +5,13 @@
             "type": "java",
             "name": "Main",
             "request": "launch",
+            "mainClass": "Study.Session_13.SimpleCommandTCPServer.Main",
+            "projectName": "PNPE"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
             "mainClass": "Study.Session_12.EquipmentStatusTCPServer.Main",
             "projectName": "PNPE"
         },
